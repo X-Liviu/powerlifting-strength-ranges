@@ -1,0 +1,9 @@
+# Only the files needed to run the project are published (whitelist).
+# Everything else stays local: data, outputs, environment, notes, presentation, course materials.
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/notebooks/
+/notebooks/*
+!/notebooks/realistic_strength_ranges.ipynb
