@@ -1,5 +1,5 @@
-# Only the files needed to run the project are published (whitelist).
-# Everything else stays local: data, outputs, environment, notes, presentation, course materials.
+# Only the files needed to run the project, plus the final slides, are published (whitelist).
+# Everything else stays local: data, outputs, environment, notes, slide build tools, course materials.
 /*
 !/.gitignore
 !/README.md
@@ -7,3 +7,6 @@
 !/notebooks/
 /notebooks/*
 !/notebooks/realistic_strength_ranges.ipynb
+!/presentation/
+/presentation/*
+!/presentation/realistic_strength_ranges.pptx
