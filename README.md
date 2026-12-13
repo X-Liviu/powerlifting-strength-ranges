@@ -4,7 +4,7 @@ Predicting a realistic range (P10-P90) for squat, bench press and deadlift from 
 
 Course project for Introduction to Data Science. Everything (problem, data, method, results and limitations) is explained inside the notebook: [`notebooks/realistic_strength_ranges.ipynb`](notebooks/realistic_strength_ranges.ipynb).
 
-The 10-slide presentation, with speaker notes, is [`presentation/realistic_strength_ranges.pptx`](presentation/realistic_strength_ranges.pptx). It is made for Microsoft PowerPoint and uses fonts that come with Office (Rockwell, Gill Sans MT); other programs may replace them.
+The 10-slide presentation is [`presentation/realistic_strength_ranges.pptx`](presentation/realistic_strength_ranges.pptx). It is made for Microsoft PowerPoint and uses fonts that come with Office (Rockwell, Gill Sans MT); other programs may replace them.
 
 ## Data
 
